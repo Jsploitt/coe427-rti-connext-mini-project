@@ -1,0 +1,16 @@
+struct ChatUser {
+    @key string<128> username;
+    string<128> group;
+    @optional string<128> firstName;
+    @optional string<128> lastName;
+};
+
+
+
+struct ChatMessage {
+    @key string<128> fromUser;
+    @key string<128> toUser;
+    @key string<128> toGroup;
+    string<1024> message;
+
+};
